@@ -74,6 +74,7 @@ Resources for evaluating and training code models:
 ### Code Search
 - [CodeSearchNet Challenge](https://github.com/github/CodeSearchNet#datasets) - Multiple datasets for code search tasks
 - [AdvTest](https://github.com/microsoft/CodeXGLUE/tree/main/Code-Code/AdvTest) - Advanced code-to-code search dataset
+- [ReMynd](https://remyndai.com) - macOS desktop app that gives your computer local photographic memory for you and your AI agents. Captures focused windows and runs local audio transcription on your Mac, stored on your computer by default.
 
 
 
